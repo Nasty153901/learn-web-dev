@@ -1,149 +1,141 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Выбор даты и времени</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Парикмахерская и барбершоп AURA</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page">
-    <header class="header">
-      <div class="container header-inner">
-        <div class="logo">LOGO</div>
-        <nav class="nav">
-          <a href="#" class="nav-link">Услуги</a>
-          <a href="#" class="nav-link">Мастера</a>
-          <a href="#" class="nav-link">Отзывы</a>
-          <a href="#" class="nav-link">Контакты</a>
-        </nav>
-        <button class="btn-login">Войти</button>
-      </div>
-    </header>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">AURA</a>
+      <nav class="nav">
+        <a href="#masters">Мастера</a>
+        <a href="#services">Услуги</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
 
-    <main class="main container">
-      <div class="steps">
-        <div class="step done">
-          <span class="step-circle">1</span>
-          <span class="step-line"></span>
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1>Парикмахерская и барбершоп AURA</h1>
+          <p>Современные мужские и женские стрижки, сложное окрашивание и уход за бородой. Запишитесь онлайн за 1 минуту.</p>
+          <a href="#services" class="btn-light">Записаться онлайн</a>
         </div>
-        <div class="step done">
-          <span class="step-circle">2</span>
-          <span class="step-line"></span>
-        </div>
-        <div class="step active">
-          <span class="step-circle">3</span>
-          <span class="step-line"></span>
+        <div class="hero-image">
+          <img src="https://unsplash.com" alt="Интерьер парикмахерской и барбершопа AURA">
         </div>
       </div>
+    </section>
 
-      <div class="title-block">
-        <button class="btn-back">← Назад</button>
-        <h1 class="page-title">Выберите дату и время</h1>
-      </div>
-
-      <div class="booking-grid">
-        <section class="card calendar-card">
-          <div class="calendar-header">
-            <button class="month-arrow">‹</button>
-            <span class="month-title">Ноябрь 2026</span>
-            <button class="month-arrow">›</button>
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Наши услуги</h2>
+        <div class="grid-4">
+          <div class="card">
+            <h3>Мужские стрижки</h3>
+            <p>Классические и современные стрижки — 45 мин</p>
+            <span class="price">1 500 ₽</span>
           </div>
-
-          <div class="weekdays">
-            <span>Пн</span>
-            <span>Вт</span>
-            <span>Ср</span>
-            <span>Чт</span>
-            <span>Пт</span>
-            <span>Сб</span>
-            <span>Вс</span>
+          <div class="card">
+            <h3>Стрижка и оформление бороды</h3>
+            <p>Комплексный уход за волосами и бородой — 60 мин</p>
+            <span class="price">2 200 ₽</span>
           </div>
-
-          <div class="days-grid">
-            <span class="day disabled">26</span>
-            <span class="day disabled">27</span>
-            <span class="day disabled">28</span>
-            <span class="day disabled">29</span>
-            <span class="day disabled">30</span>
-            <span class="day disabled">31</span>
-            <span class="day">1</span>
-
-            <span class="day">2</span>
-            <span class="day">3</span>
-            <span class="day">4</span>
-            <span class="day">5</span>
-            <span class="day">6</span>
-            <span class="day">7</span>
-            <span class="day">8</span>
-
-            <span class="day">9</span>
-            <span class="day">10</span>
-            <span class="day">11</span>
-            <span class="day">12</span>
-            <span class="day selected">13</span>
-            <span class="day">14</span>
-            <span class="day">15</span>
-
-            <span class="day">16</span>
-            <span class="day">17</span>
-            <span class="day">18</span>
-            <span class="day">19</span>
-            <span class="day">20</span>
-            <span class="day">21</span>
-            <span class="day today">22</span>
-
-            <span class="day">23</span>
-            <span class="day">24</span>
-            <span class="day">25</span>
-            <span class="day">26</span>
-            <span class="day">27</span>
-            <span class="day">28</span>
-            <span class="day">29</span>
+          <div class="card">
+            <h3>Женские стрижки и укладки</h3>
+            <p>Создание формы, уход и стойкая укладка — 60 мин</p>
+            <span class="price">2 500 ₽</span>
           </div>
-        </section>
-
-        <section class="card time-card">
-          <h2 class="card-subtitle">Доступное время</h2>
-          <div class="time-grid">
-            <button class="time-slot">10:00</button>
-            <button class="time-slot busy" disabled>11:00 (занято)</button>
-            <button class="time-slot">12:00</button>
-            <button class="time-slot busy" disabled>13:00 (занято)</button>
-            <button class="time-slot">14:00</button>
-            <button class="time-slot">15:00</button>
-            <button class="time-slot selected">16:00</button>
-            <button class="time-slot">17:00</button>
-            <button class="time-slot">18:00</button>
-            <button class="time
-            slot busy" disabled>19:00 (занято)</button>
+          <div class="card">
+            <h3>Сложное окрашивание</h3>
+            <p>Аиртач, шатуш, тонирование и уход — 120 мин</p>
+            <span class="price">4 500 ₽</span>
           </div>
-        </section>
-      </div>
-
-      <div class="bottom-bar">
-        <div class="summary-text">Выбрано: 13 ноября, 16:00</div>
-        <button class="btn-next">Далее</button>
-      </div>
-    </main>
-
-    <footer class="footer">
-      <div class="container footer-inner">
-        <div class="footer-col">
-          <div class="logo footer-logo">LOGO</div>
-          <p class="footer-desc">Барбершоп и студия стрижек. Онлайн-запись 24/7.</p>
-        </div>
-        <div class="footer-col">
-          <p>Услуги</p>
-          <p>Мастера</p>
-          <p>Отзывы</p>
-        </div>
-        <div class="footer-col">
-          <p>+7 (999) 000-00-00</p>
-          <p>Ежедневно с 10:00 до 21:00</p>
         </div>
       </div>
-    </footer>
-  </div>
+    </section>
+    <section id="masters" class="section">
+      <div class="container">
+        <h2 class="section-title">Наши мастера</h2>
+        <div class="grid-4">
+          <div class="card master-card">
+            <div class="avatar">М</div>
+            <h3>Марина</h3>
+            <p>Парикмахер-колорист</p>
+            <div class="rating">рейтинг ★ 5.0</div>
+            <button type="button" class="btn-dark">Выбрать</button>
+          </div>
+          <div class="card master-card">
+            <div class="avatar">А</div>
+            <h3>Анна</h3>
+            <p>Стилист-универсал</p>
+            <div class="rating">рейтинг ★ 4.9</div>
+            <button type="button" class="btn-dark">Выбрать</button>
+          </div>
+          <div class="card master-card">
+            <div class="avatar">Д</div>
+            <h3>Дмитрий</h3>
+            <p>Барбер</p>
+            <div class="rating">рейтинг ★ 4.9</div>
+            <button type="button" class="btn-dark">Выбрать</button>
+          </div>
+          <div class="card master-card">
+            <div class="avatar">М</div>
+            <h3>Марк</h3>
+            <p>Барбер</p>
+            <div class="rating">рейтинг ★ 4.8</div>
+            <button type="button" class="btn-dark">Выбрать</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <div class="container">
+        <h2 class="section-title">Отзывы</h2>
+        <div class="grid-3">
+          <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Отличный сервис и внимательные мастера, стрижка получилась идеальной!</p>
+            <strong>Мария П.</strong>
+          </div>
+          <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Анна — лучший специалист, всем советую. Уютная атмосфера в салоне.</p>
+            <strong>Виктория В.</strong>
+          </div>
+          <div class="card">
+            <div class="stars">★★★★★</div>
+            <p>Барберы очень прикольные, Дмитрий отлично оформил бороду.</p>
+            <strong>Виталий Б.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-logo">ПАРИКМАХЕРСКАЯ И БАРБЕРШОП AURA</div>
+        <p class="copyright">© 2026. Все права защищены</p>
+      </div>
+      <div>
+        <h4>КОНТАКТЫ</h4>
+        <p>📍 ул. Садовая, 15, Москва</p>
+        <p>📞 +7 (495) 123-45-67</p>
+      </div>
+      <div>
+        <h4>РЕЖИМ РАБОТЫ</h4>
+        <p>Пн–Вс: 8:00 – 20:00</p>
+      </div>
+    </div>
+  </footer>
 </body>
-</html>-
+</html>
