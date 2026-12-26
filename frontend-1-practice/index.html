@@ -3,121 +3,111 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Парикмахерская и барбершоп AURA</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Выбор даты и времени — AURA</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="header">
     <div class="container header-inner">
       <a href="#" class="logo">AURA</a>
       <nav class="nav">
-        <a href="#masters">Мастера</a>
-        <a href="#services">Услуги</a>
-        <a href="#reviews">Отзывы</a>
+        <a href="#">Мастера</a>
+        <a href="#">Услуги</a>
+        <a href="#">Отзывы</a>
         <a href="#contacts">Контакты</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <h1>Парикмахерская и барбершоп AURA</h1>
-          <p>Современные мужские и женские стрижки, сложное окрашивание и уход за бородой. Запишитесь онлайн за 1 минуту.</p>
-          <a href="#services" class="btn-light">Записаться онлайн</a>
-        </div>
-        <div class="hero-image">
-          <img src="https://unsplash.com" alt="Интерьер парикмахерской и барбершопа AURA">
-        </div>
+  <main class="main">
+    <div class="container">
+      <div class="steps">
+        <span class="step">1. Мастера</span>
+        <span class="step">2. Услуга</span>
+        <span class="step active">3. Дата и время</span>
+        <span class="step">4. Контакты</span>
+        <span class="step">5. Готово</span>
       </div>
-    </section>
 
-    <section id="services" class="section">
-      <div class="container">
-        <h2 class="section-title">Наши услуги</h2>
-        <div class="grid-4">
-          <div class="card">
-            <h3>Мужские стрижки</h3>
-            <p>Классические и современные стрижки — 45 мин</p>
-            <span class="price">1 500 ₽</span>
-          </div>
-          <div class="card">
-            <h3>Стрижка и оформление бороды</h3>
-            <p>Комплексный уход за волосами и бородой — 60 мин</p>
-            <span class="price">2 200 ₽</span>
-          </div>
-          <div class="card">
-            <h3>Женские стрижки и укладки</h3>
-            <p>Создание формы, уход и стойкая укладка — 60 мин</p>
-            <span class="price">2 500 ₽</span>
-          </div>
-          <div class="card">
-            <h3>Сложное окрашивание</h3>
-            <p>Аиртач, шатуш, тонирование и уход — 120 мин</p>
-            <span class="price">4 500 ₽</span>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="masters" class="section">
-      <div class="container">
-        <h2 class="section-title">Наши мастера</h2>
-        <div class="grid-4">
-          <div class="card master-card">
-            <div class="avatar">М</div>
-            <h3>Марина</h3>
-            <p>Парикмахер-колорист</p>
-            <div class="rating">рейтинг ★ 5.0</div>
-            <button type="button" class="btn-dark">Выбрать</button>
-          </div>
-          <div class="card master-card">
-            <div class="avatar">А</div>
-            <h3>Анна</h3>
-            <p>Стилист-универсал</p>
-            <div class="rating">рейтинг ★ 4.9</div>
-            <button type="button" class="btn-dark">Выбрать</button>
-          </div>
-          <div class="card master-card">
-            <div class="avatar">Д</div>
-            <h3>Дмитрий</h3>
-            <p>Барбер</p>
-            <div class="rating">рейтинг ★ 4.9</div>
-            <button type="button" class="btn-dark">Выбрать</button>
-          </div>
-          <div class="card master-card">
-            <div class="avatar">М</div>
-            <h3>Марк</h3>
-            <p>Барбер</p>
-            <div class="rating">рейтинг ★ 4.8</div>
-            <button type="button" class="btn-dark">Выбрать</button>
-          </div>
-        </div>
-      </div>
-    </section>
+      <h1 class="page-title">Выберите дату и время:</h1>
 
-    <section id="reviews" class="section">
-      <div class="container">
-        <h2 class="section-title">Отзывы</h2>
-        <div class="grid-3">
-          <div class="card">
-            <div class="stars">★★★★★</div>
-            <p>Отличный сервис и внимательные мастера, стрижка получилась идеальной!</p>
-            <strong>Мария П.</strong>
+      <div class="booking-grid">
+        <section class="card">
+          <div class="cal-header">
+            <button type="button" class="cal-arrow" aria-label="Предыдущий месяц">‹</button>
+            <span class="cal-month">Ноябрь 2026</span>
+            <button type="button" class="cal-arrow" aria-label="Следующий месяц">›</button>
           </div>
-          <div class="card">
-            <div class="stars">★★★★★</div>
-            <p>Анна — лучший специалист, всем советую. Уютная атмосфера в салоне.</p>
-            <strong>Виктория В.</strong>
+
+          <div class="weekdays">
+            <span>Пн</span>
+            <span>Вт</span>
+            <span>Ср</span>
+            <span>Чт</span>
+            <span>Пт</span>
+            <span>Сб</span>
+            <span>Вс</span>
           </div>
-          <div class="card">
-            <div class="stars">★★★★★</div>
-            <p>Барберы очень прикольные, Дмитрий отлично оформил бороду.</p>
-            <strong>Виталий Б.</strong>
+
+          <div class="days-grid">
+            <span class="day empty"></span>
+            <span class="day empty"></span>
+            <span class="day empty"></span>
+            <span class="day empty"></span>
+            <span class="day empty"></span>
+            <span class="day empty"></span>
+            <button type="button" class="day past" disabled>1</button>
+            <button type="button" class="day past" disabled>2</button>
+            <button type="button" class="day past" disabled>3</button>
+            <button type="button" class="day past" disabled>4</button>
+            <button type="button" class="day past" disabled>5</button>
+            <button type="button" class="day past" disabled>6</button>
+            <button type="button" class="day past" disabled>7</button>
+            <button type="button" class="day past" disabled>8</button>
+            <button type="button" class="day past" disabled>9</button>
+            <button type="button" class="day past" disabled>10</button>
+            <button type="button" class="day past" disabled>11</button>
+            <button type="button" class="day past" disabled>12</button>
+            <button type="button" class="day past" disabled>13</button>
+            <button type="button" class="day past" disabled>14</button>
+            <button type="button" class="day selected">15</button>
+            <button type="button" class="day">16</button>
+            <button type="button" class="day">17</button>
+            <button type="button" class="day">18</button>
+            <button type="button" class="day">19</button>
+            <button type="button" class="day">20</button>
+            <button type="button" class="day">21</button>
+            <button type="button" class="day">22</button>
+            <button type="button" class="day">23</button>
+            <button type="button" class="day">24</button>
+            <button type="button" class="day">25</button>
+            <button type="button" class="day">26</button>
+            <button type="button" class="day">27</button>
+            <button type="button" class="day">28</button>
+            <button type="button" class="day">29</button>
+            <button type="button" class="day">30</button>
           </div>
-        </div>
+        </section>
+        <section class="card">
+          <h2 class="card-title">Доступное время</h2>
+          <div class="slots-grid">
+            <button type="button" class="slot">10:00</button>
+            <button type="button" class="slot selected">11:00</button>
+            <button type="button" class="slot busy" disabled>12:00</button>
+            <button type="button" class="slot">13:00</button>
+            <button type="button" class="slot">14:00</button>
+            <button type="button" class="slot busy" disabled>15:00</button>
+            <button type="button" class="slot">16:00</button>
+            <button type="button" class="slot">17:00</button>
+          </div>
+        </section>
       </div>
-    </section>
+
+      <div class="bottom-bar">
+        <p class="summary">Выбрано: воскресенье, 15 ноября 2026, 11:00</p>
+        <button type="button" class="btn-dark">Далее</button>
+      </div>
+    </div>
   </main>
 
   <footer id="contacts" class="footer">
@@ -127,12 +117,12 @@
         <p class="copyright">© 2026. Все права защищены</p>
       </div>
       <div>
-        <h4>КОНТАКТЫ</h4>
+        <h2>КОНТАКТЫ</h2>
         <p>📍 ул. Садовая, 15, Москва</p>
         <p>📞 +7 (495) 123-45-67</p>
       </div>
       <div>
-        <h4>РЕЖИМ РАБОТЫ</h4>
+        <h2>РЕЖИМ РАБОТЫ</h2>
         <p>Пн–Вс: 8:00 – 20:00</p>
       </div>
     </div>
