@@ -1,0 +1,70 @@
+class Appoinment:
+    def __init__(self, appointment_id: int, client_name: str, master_id: int, service_id: int, time: str):
+        self.id = appointment_id
+        self.client_name = client_name
+        self.master_id = master_id
+        self.service_id = service_id
+        self.time = time
+
+class Master:
+    def __init__(self, master_id: int, name: str):
+        self.master_id = master_id
+        self.name = name
+
+class Service:
+    def __init__(self, service_id: int, title: str):
+        self.service_id = service_id
+        self.title = title
+
+masters = [Master(1, "Дмитрий"), Master(2, "Марина")]
+services = [Service(1, "Мужская стрижка"), Service(2, "Стрижка + борода")]
+
+def get_master(master_id: int):
+    for m in masters:
+        if m.master_id == master_id:
+            return m
+    return None
+
+def get_service(service_id: int):
+    for s in services:
+        if s.service_id == service_id:
+            return s
+    return None
+
+appointments = []
+
+def create_appointment(
+    client_name: str,
+    master_id: int,
+    service_id: int,
+    time: str,
+) -> Appoinment | None:
+    if not client_name or master_id is None or service_id is None or not time:
+        return None
+
+    master = get_master(master_id)
+    service = get_service(service_id)
+
+    if master is None or service is None:
+        return None
+
+    appointment = Appoinment(
+        appointment_id=len(appointments) + 1,
+        client_name=client_name,
+        master_id=master.master_id,
+        service_id=service.service_id,
+        time=time,
+    )
+    appointments.append(appointment)
+    return appointment
+
+first_appointment = create_appointment("Иванова А.А.", 1, 1, "10:00")
+second_appointment = create_appointment("Петрова А.А.", 1, 1, "11:00")
+
+print("Список записей:")
+for appointment in appointments:
+    print(appointment.client_name, appointment.time)
+
+appointments.clear()
+no_correct_appointment = create_appointment("", 1, 1, "12:00")
+print(len(appointments))

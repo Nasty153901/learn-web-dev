@@ -1,0 +1,57 @@
+from fastapi import FastAPI
+from fastapi.responses import JSONResponse
+
+app = FastAPI()
+
+categories = [
+    {"id": 1, "name": "Стрижки и укладки"},
+    {"id": 2, "name": "Маникюр и педикюр"},
+    {"id": 3, "name": "Брови и ресницы"},
+    {"id": 4, "name": "Спа-процедуры"},
+]
+
+services = [
+    {"id": 1, "name": "Мужская стрижка", "categoryId": 1},
+    {"id": 2, "name": "Женская стрижка", "categoryId": 1},
+    {"id": 3, "name": "Детская стрижка", "categoryId": 1},
+    {"id": 4, "name": "Укладка", "categoryId": 1},
+    {"id": 5, "name": "Стрижка бороды", "categoryId": 1},
+    {"id": 6, "name": "Классический маникюр", "categoryId": 2},
+    {"id": 7, "name": "Аппаратный маникюр", "categoryId": 2},
+    {"id": 8, "name": "Педикюр", "categoryId": 2},
+    {"id": 9, "name": "Покрытие гель-лак", "categoryId": 2},
+    {"id": 10, "name": "Укрепление ногтей", "categoryId": 2},
+    {"id": 11, "name": "Коррекция бровей", "categoryId": 3},
+    {"id": 12, "name": "Окрашивание бровей", "categoryId": 3},
+    {"id": 13, "name": "Ламинирование ресниц", "categoryId": 3},
+    {"id": 14, "name": "Наращивание ресниц", "categoryId": 3},
+    {"id": 15, "name": "Массаж спины", "categoryId": 4},
+    {"id": 16, "name": "Обертывание", "categoryId": 4},
+    {"id": 17, "name": "Скрабирование", "categoryId": 4},
+    {"id": 18, "name": "Релакс-комплекс", "categoryId": 4},
+]
+
+@app.get("/categories")
+def get_categories():
+    result = []
+    for category in categories:
+        count = sum(1 for s in services if s["categoryId"] == category["id"])
+        result.append({
+            "id": category["id"],
+            "name": category["name"],
+            "servicesCount": count,
+        })
+    return result
+
+@app.get("/categories/{category_id}")
+def get_category_by_id(category_id: int):
+    for category in categories:
+        if category["id"] == category_id:
+            count = sum(1 for s in services if s["categoryId"] == category["id"])
+            return {
+                "id": category["id"],
+                "name": category["name"],
+                "servicesCount": count,
+            }
+    return JSONResponse(status_code=404, content="Category not found")
+    
